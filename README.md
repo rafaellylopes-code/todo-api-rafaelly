@@ -1,5 +1,3 @@
-<img width="525" height="205" alt="image" src="https://github.com/user-attachments/assets/e9a5ec50-7806-4034-a9c3-f0eeb79711e8" /># API de Tarefas
-
 **Aluno(a):** _(Rafaelly Fernanda Henrique Lopes)_
 
 API de gestão de tarefas feita com Node.js, Express e MySQL, no padrão MVC.
