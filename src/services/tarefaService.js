@@ -26,4 +26,50 @@ const [resultado] = await db.query(
 );
 return await buscarTarefaPorId(resultado.insertId);
 }
-module.exports = { listarTarefas,buscarTarefaPorId,criarTarefa  };
+
+async function criarTarefa(dados) {
+  const [resultado] = await db.query(
+    "INSERT INTO tarefas (titulo, prioridade, status) VALUES (?, ?, ?)",
+    [dados.titulo, dados.prioridade, dados.status],
+  );
+  return await buscarTarefaPorId(resultado.insertId);
+}
+
+async function criarTarefa(dados) {
+  const [resultado] = await db.query(
+    "INSERT INTO tarefas (titulo, prioridade, status) VALUES (?, ?, ?)",
+    [dados.titulo, dados.prioridade, dados.status],
+  );
+  return await buscarTarefaPorId(resultado.insertId);
+}
+async function atualizarTarefa(id, dados) {
+  const tarefa = await buscarTarefaPorId(id);
+  if (!tarefa) return null;
+
+  await db.query(
+    "UPDATE tarefas SET titulo = ?, prioridade = ?, status = ? WHERE id = ?",
+    [dados.titulo, dados.prioridade, dados.status, id]
+  );
+
+  return await buscarTarefaPorId(id);
+}
+
+async function atualizarParcialTarefa(id, dados) {
+  const tarefa = await buscarTarefaPorId(id);
+  if (!tarefa) return null;
+
+  if (dados.titulo !== undefined) tarefa.titulo = dados.titulo;
+  if (dados.prioridade !== undefined) tarefa.prioridade = dados.prioridade;
+  if (dados.status !== undefined) tarefa.status = dados.status;
+
+  return await atualizarTarefa(id, tarefa);
+}
+
+module.exports = {
+  listarTarefas,
+  buscarTarefaPorId,
+  criarTarefa,
+    atualizarTarefa,
+    atualizarParcialTarefa
+};
+

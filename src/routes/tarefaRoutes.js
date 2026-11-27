@@ -6,8 +6,10 @@ const validarId = require("../middlewares/validarId");
 
 const router = express.Router();
 
-// As rotas de /tarefas entram aqui. Exemplo:
- router.get("/", tarefaController.listar);
- router.get("/:id", validarId, tarefaController.buscarPorId);
-router.post("/", tarefaController.criar); 
+router.get("/", tarefaController.listar);
+router.get("/:id", validarId, tarefaController.buscarPorId);
+router.post("/", tarefaController.criar);
+router.put("/:id", validarId, tarefaController.atualizar);
+router.patch("/:id", validarId, tarefaController.atualizarParcial);
 module.exports = router;
+

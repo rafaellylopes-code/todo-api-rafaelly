@@ -15,8 +15,27 @@ return;
 res.status(200).json(tarefa);
 }
 async function criar(req, res) {
-const novaTarefa = await tarefaService.criarTarefa(req.body);
-res.status(201).json(novaTarefa);
+  const novaTarefa = await tarefaService.criarTarefa(req.body);
+  res.status(201).json(novaTarefa);
+}
+async function atualizar(req, res) {
+  const tarefa = await tarefaService.atualizarTarefa(req.params.id, req.body);
+  if (!tarefa) return res.status(404).json({ erro: "Tarefa não encontrada" });
+  res.status(200).json(tarefa);
+}
+async function atualizarParcial(req, res) {
+  const tarefa = await tarefaService.atualizarParcialTarefa(req.params.id, req.body);
+  if (!tarefa) return res.status(404).json({ erro: "Tarefa não encontrada" });
+  res.status(200).json(tarefa);
 }
 
-module.exports = { listar,buscarPorId, criar};
+module.exports = {
+  listar,
+  buscarPorId,
+  criar,
+  atualizar,
+  atualizarParcial
+};
+
+
+
