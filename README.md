@@ -37,8 +37,9 @@ _(Sprint 2: uma linha para cada rota da API)_
 <img width="1107" height="615" alt="image" src="https://github.com/user-attachments/assets/be703f99-538f-4742-bf88-b4ed16d3da3a" />
 
 **Quadro no fim:**
+<img width="392" height="744" alt="image" src="https://github.com/user-attachments/assets/748f720a-e7e1-4602-a42c-4df74c181575" />
 
-![Quadro no fim do Sprint 1](docs/sprint1-fim.png)
+
 
 **Placar do `npm run conferir`:** Sprint 1: _(14)_ de 14 · Bônus: _(0)_ de 5
 
