@@ -28,13 +28,18 @@ async function atualizarParcial(req, res) {
   if (!tarefa) return res.status(404).json({ erro: "Tarefa não encontrada" });
   res.status(200).json(tarefa);
 }
-
+async function deletar(req, res) {
+  const apagou = await tarefaService.deletarTarefa(req.params.id);
+  if (!apagou) return res.status(404).json({ erro: "Tarefa não encontrada" });
+  res.status(204).send();
+}
 module.exports = {
   listar,
   buscarPorId,
   criar,
   atualizar,
-  atualizarParcial
+  atualizarParcial,
+  deletar
 };
 
 
