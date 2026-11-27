@@ -1,4 +1,4 @@
-# API de Tarefas
+<img width="525" height="205" alt="image" src="https://github.com/user-attachments/assets/e9a5ec50-7806-4034-a9c3-f0eeb79711e8" /># API de Tarefas
 
 **Aluno(a):** _(Rafaelly Fernanda Henrique Lopes)_
 
@@ -23,8 +23,9 @@ _(Sprint 2: uma linha para cada rota da API)_
 ## Diagrama de classes
 
 ![Diagrama de classes](docs/diagrama-classes.png)
+<img width="525" height="205" alt="image" src="https://github.com/user-attachments/assets/8c8fc24d-297f-49a3-bd23-ff3097040303" />
 
----
+
 
 # Acompanhamento do projeto
 
