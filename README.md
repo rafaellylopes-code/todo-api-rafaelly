@@ -22,20 +22,21 @@ _(Sprint 2: uma linha para cada rota da API)_
 
 ## Diagrama de classes
 
-![Diagrama de classes](docs/diagrama-classes.png)
+
 <img width="525" height="205" alt="image" src="https://github.com/user-attachments/assets/8c8fc24d-297f-49a3-bd23-ff3097040303" />
 
 
 
 # Acompanhamento do projeto
 
-**Quadro usado:** _(preencher: GitHub Projects ou Trello)_
+**Quadro usado:** _(GitHub Projects)_
 
 ## Sprint 1 — Tarefas
 
 **Quadro no início:**
 
-![Quadro no início do Sprint 1](docs/sprint1-inicio.png)
+
+<img width="1107" height="615" alt="image" src="https://github.com/user-attachments/assets/be703f99-538f-4742-bf88-b4ed16d3da3a" />
 
 **Quadro no fim:**
 
