@@ -8,7 +8,7 @@ router.get("/", categoriaController.listarCategorias);
 router.get("/:id", validarId, categoriaController.buscarCategoriaPorId);
 router.post("/", categoriaController.criarCategoria);
 router.put("/:id", validarId, categoriaController.atualizar);
-router.patch("/:id", validarId, categoriaController.atualizarParcial);
+router.patch("/:id", validarId, categoriaController.atualizar);
 router.delete("/:id", validarId, categoriaController.deletarCategoria);
 
 module.exports = router;
