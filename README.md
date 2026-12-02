@@ -1,8 +1,6 @@
-<<<<<<< HEAD
+
 # API de Tarefas
 
-=======
->>>>>>> b9d8ec7f38870d37e5e59dee29f1409cf39f8990
 **Aluno(a):** _(Rafaelly Fernanda Henrique Lopes)_
 
 API de gestão de tarefas feita com Node.js, Express e MySQL, no padrão MVC.
@@ -41,8 +39,12 @@ _(Sprint 2: uma linha para cada rota da API)_
 
 <img width="1107" height="615" alt="image" src="https://github.com/user-attachments/assets/be703f99-538f-4742-bf88-b4ed16d3da3a" />
 
+
 **Quadro no fim:**
-<img width="392" height="744" alt="image" src="https://github.com/user-attachments/assets/748f720a-e7e1-4602-a42c-4df74c181575" />
+
+
+<img width="824" height="689" alt="image" src="https://github.com/user-attachments/assets/e3c577e8-2d30-495e-bb58-4d293ebc9606" />
+
 
 
 
@@ -52,16 +54,18 @@ _(Sprint 2: uma linha para cada rota da API)_
 
 **Quadro no início:**
 
-![Quadro no início do Sprint 2](docs/sprint2-inicio.png)
+<img width="875" height="458" alt="image" src="https://github.com/user-attachments/assets/99f170d1-6c91-483e-b434-0e9d8a7715f6" />
+
 
 **Quadro no fim:**
 
-![Quadro no fim do Sprint 2](docs/sprint2-fim.png)
+<img width="847" height="703" alt="image" src="https://github.com/user-attachments/assets/b795d16c-bbbe-4aae-bcf0-d94d3fcab0a0" />
 
-**Placar do `npm run conferir`:** Sprint 1: _(preencher)_ de 14 · Sprint 2: _(preencher)_ de 8 · Bônus: _(preencher)_ de 5
+
+**Placar do `npm run conferir`:** Sprint 1: _(14)_ de 14 · Sprint 2: _(preencher)_ de 8 · Bônus: _(preencher)_ de 5
 
 ## Reflexão final
 
-- **O que aprendi:** _(preencher)_
-- **O que foi mais difícil:** _(preencher)_
-- **O que eu faria diferente:** _(preencher)_
+- **O que aprendi:** _(Aprendi como usar o git hub igual ao trello, dar o commit sem precisar usar o terminal e modifivar o README pelo git hub)_
+- **O que foi mais difícil:** _(completar os espaços que estavam vazios sem dar erro em nada)_
+- **O que eu faria diferente:** _(faria o sprint 2 igual ao 1, de ir fazendo e colocando no git hub e no docs)_
