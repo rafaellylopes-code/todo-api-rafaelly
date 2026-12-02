@@ -19,8 +19,8 @@ return linhas[0];
 
 async function criarTarefa(dados) {
 const [resultado] = await db.query(
-"INSERT INTO tarefas (titulo, prioridade, status) VALUES (?, ?, ?)",
-[dados.titulo, dados.prioridade, dados.status],
+    "INSERT INTO tarefas (titulo, prioridade, status, categoria_id) VALUES (?, ?, ?, ____)",
+    [dados.titulo, dados.prioridade, dados.status, dados.____________],
 );
 return await buscarTarefaPorId(resultado.insertId);
 }
