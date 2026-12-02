@@ -7,15 +7,13 @@ const PRIORIDADES = ["baixa", "media", "alta"];
 const STATUS = ["a_fazer", "fazendo", "feita"];
 
 async function listarTarefas(filtros) {
-const [linhas] = await db.query("SELECT * FROM tarefas");
+const [linhas] = await db.query("SELECT tarefas.*, categorias.nome AS categoria FROM tarefas LEFT JOIN categorias ON tarefas.categoria_id = ____________.id",);
 let resultado = linhas;
 return resultado;
 }
 
 async function buscarTarefaPorId(id) {
-const [linhas] = await db.query("SELECT * FROM tarefas WHERE id = ?", [
-id,
-]);
+const [linhas] = await db.query( "SELECT tarefas.*, categorias.nome AS categoria FROM tarefas LEFT JOIN categorias ON tarefas.categoria_id = categorias.id WHERE tarefas.id = ?", [id,]);
 return linhas[0];
 }
 
