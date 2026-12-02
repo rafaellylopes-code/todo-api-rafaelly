@@ -62,7 +62,7 @@ _(Sprint 2: uma linha para cada rota da API)_
 <img width="847" height="703" alt="image" src="https://github.com/user-attachments/assets/b795d16c-bbbe-4aae-bcf0-d94d3fcab0a0" />
 
 
-**Placar do `npm run conferir`:** Sprint 1: _(14)_ de 14 · Sprint 2: _(preencher)_ de 8 · Bônus: _(preencher)_ de 5
+**Placar do `npm run conferir`:** Sprint 1: _(14)_ de 14 · Sprint 2: _(8)_ de 8 · Bônus: _(5)_ de 5
 
 ## Reflexão final
 
